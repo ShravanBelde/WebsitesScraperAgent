@@ -1,0 +1,17 @@
+# Secrets & credentials — NEVER commit
+.env
+credentials.json
+token.json
+
+# Temp / intermediate processing files (regenerated as needed)
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store

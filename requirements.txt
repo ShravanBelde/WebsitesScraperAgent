@@ -1,0 +1,13 @@
+# Core scraping
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+
+# Config
+python-dotenv>=1.0
+
+# Optional: managed scraping that handles JS/anti-bot (uncomment if used)
+# firecrawl-py>=1.0
+
+# Optional: LLM-based extraction (uncomment if used)
+# anthropic>=0.40

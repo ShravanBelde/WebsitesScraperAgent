@@ -1,0 +1,714 @@
+[
+  {
+    "name": "Regency Hotel Management",
+    "website": "http://www.regency-mgmt.com/"
+  },
+  {
+    "name": "Sage Hospitality Group",
+    "website": "https://www.sagehospitalitygroup.com/"
+  },
+  {
+    "name": "Concord Hospitality Enterprises",
+    "website": "http://www.concordhotels.com/"
+  },
+  {
+    "name": "Crestline Hotels and Resorts",
+    "website": "https://www.crestlinehotels.com/"
+  },
+  {
+    "name": "Peregrine Hospitality",
+    "website": "https://www.peregrinehg.com/"
+  },
+  {
+    "name": "CoralTree Hospitality",
+    "website": "https://www.coraltreehospitality.com/"
+  },
+  {
+    "name": "My Place Hotels of America",
+    "website": "http://myplacehotels.com/"
+  },
+  {
+    "name": "OTO Development",
+    "website": "https://www.otodevelopment.com/"
+  },
+  {
+    "name": "PM Hotel Group",
+    "website": "http://www.pmhotelgroup.com/"
+  },
+  {
+    "name": "First Hospitality",
+    "website": "https://www.firsthospitality.com/"
+  },
+  {
+    "name": "MGM Resorts International",
+    "website": "http://www.mgmresorts.com/"
+  },
+  {
+    "name": "Montage International",
+    "website": "https://www.montageinternational.com/"
+  },
+  {
+    "name": "Hotel Equities",
+    "website": "http://hotelequities.com/"
+  },
+  {
+    "name": "InTown Suites",
+    "website": "https://www.intownsuites.com/"
+  },
+  {
+    "name": "InnVest Hotels LP",
+    "website": "https://www.innvesthotels.com/"
+  },
+  {
+    "name": "Caesars Entertainment",
+    "website": "https://www.caesars.com/"
+  },
+  {
+    "name": "Crescent Hotels & Resorts",
+    "website": "https://www.crescenthotels.com/"
+  },
+  {
+    "name": "InterMountain Management",
+    "website": "https://www.immhotels.com/"
+  },
+  {
+    "name": "Northland Properties",
+    "website": "https://northland.ca/"
+  },
+  {
+    "name": "Outrigger Hospitality Group",
+    "website": "https://www.outrigger.com/"
+  },
+  {
+    "name": "Pinnacle Hotel Management, LLC",
+    "website": "http://www.pinnaclehotelmanagement.com/"
+  },
+  {
+    "name": "Pyramid Global Hospitality",
+    "website": "http://www.pyramidglobal.com/"
+  },
+  {
+    "name": "American Liberty Hospitality",
+    "website": "https://www.amliberty.com/"
+  },
+  {
+    "name": "Stonebridge Companies",
+    "website": "http://www.stonebridgecompanies.com/"
+  },
+  {
+    "name": "Coury Hospitality",
+    "website": "https://www.couryhospitality.com/"
+  },
+  {
+    "name": "HEI Hotels & Resorts",
+    "website": "http://www.heihotels.com/"
+  },
+  {
+    "name": "J&P Asset Management, Inc.",
+    "website": "http://www.jpassetmanagement.com/"
+  },
+  {
+    "name": "Midas Hospitality",
+    "website": "http://www.midashospitality.com/"
+  },
+  {
+    "name": "Delaware North",
+    "website": "https://www.delawarenorth.com/"
+  },
+  {
+    "name": "Pacific Hospitality Group",
+    "website": "http://pacifichospitality.com/"
+  },
+  {
+    "name": "Raymond Management Company",
+    "website": "http://www.raymondteam.com/"
+  },
+  {
+    "name": "Sandpiper Hospitality",
+    "website": "https://sandpiperhospitality.com/"
+  },
+  {
+    "name": "White Lodging Services",
+    "website": "http://www.whitelodging.com/"
+  },
+  {
+    "name": "BWH Hotels",
+    "website": "http://www.bestwestern.com/"
+  },
+  {
+    "name": "Ennismore",
+    "website": "https://ennismore.com/"
+  },
+  {
+    "name": "HHM Hotels",
+    "website": "https://www.hhmhospitality.com/"
+  },
+  {
+    "name": "Vail Resorts",
+    "website": "http://www.vailresorts.com/"
+  },
+  {
+    "name": "Choice Hotels International",
+    "website": "http://www.choicehotels.com/"
+  },
+  {
+    "name": "Four Seasons Hotels and Resorts",
+    "website": "http://www.fourseasons.com/"
+  },
+  {
+    "name": "GF Hotels & Resorts",
+    "website": "http://www.gfhotels.com/"
+  },
+  {
+    "name": "ITC Hotels",
+    "website": "https://www.itchotels.in/"
+  },
+  {
+    "name": "LBA Hospitality",
+    "website": "https://www.lbahospitality.com/"
+  },
+  {
+    "name": "Wyndham Hotels & Resorts",
+    "website": "https://www.wyndhamhotels.com/about-us"
+  },
+  {
+    "name": "Xanterra Travel Collection",
+    "website": "https://www.xanterra.com/"
+  },
+  {
+    "name": "Ashford Inc.",
+    "website": "https://www.ashfordinc.com/"
+  },
+  {
+    "name": "Castle Resorts & Hotels",
+    "website": "https://www.castleresorts.com/"
+  },
+  {
+    "name": "Montage Hotels & Resorts",
+    "website": "https://www.montagehotels.com/"
+  },
+  {
+    "name": "Coast Hotels",
+    "website": "https://www.coasthotels.com/"
+  },
+  {
+    "name": "Kalthia Group Hotels",
+    "website": "http://www.kalthiagrouphotels.com/"
+  },
+  {
+    "name": "NCG Hospitality",
+    "website": "http://www.ncghospitality.com/"
+  },
+  {
+    "name": "Omni Hotels & Resorts",
+    "website": "http://www.omnihotels.com/"
+  },
+  {
+    "name": "Pursuit Collection",
+    "website": "https://www.pursuitcollection.com/"
+  },
+  {
+    "name": "Buffalo Lodging Associates, LLC",
+    "website": "http://buffalolodging.com/"
+  },
+  {
+    "name": "Chartwell Hospitality",
+    "website": "https://www.chartwellhospitality.com/"
+  },
+  {
+    "name": "Hawkeye Hotels",
+    "website": "https://www.hawkeyehotels.com/"
+  },
+  {
+    "name": "Newport Hospitality Group",
+    "website": "https://www.nhghotels.com/"
+  },
+  {
+    "name": "Northwood Hospitality",
+    "website": "https://northwoodhospitality.com/"
+  },
+  {
+    "name": "Rosewood Hotel Group",
+    "website": "http://www.rosewoodhotelgroup.com/"
+  },
+  {
+    "name": "Scenic Hotel Group",
+    "website": "https://www.scenichotelgroup.co.nz/"
+  },
+  {
+    "name": "Travel + Leisure Co.",
+    "website": "https://www.travelandleisure.com/"
+  },
+  {
+    "name": "Colwen Hotels",
+    "website": "http://www.colwenhotels.com/"
+  },
+  {
+    "name": "Compass Hospitality",
+    "website": "https://www.compasshospitality.com/"
+  },
+  {
+    "name": "Daly Seven Hotels",
+    "website": "http://www.dalyseven.com/"
+  },
+  {
+    "name": "Six Senses",
+    "website": null
+  },
+  {
+    "name": "Columbia Hospitality",
+    "website": "https://www.columbiahospitality.com/"
+  },
+  {
+    "name": "EOS Hospitality",
+    "website": "https://www.eoshospitality.com/"
+  },
+  {
+    "name": "Innisfree Hotels",
+    "website": "http://innisfreehotels.com/"
+  },
+  {
+    "name": "Island Hospitality Management",
+    "website": "http://www.islandhospitality.com/"
+  },
+  {
+    "name": "Kolter Hospitality",
+    "website": "https://www.kolterhospitality.com/"
+  },
+  {
+    "name": "Mandarin Oriental Hotel Group",
+    "website": "https://www.mandarinoriental.com/"
+  },
+  {
+    "name": "Naples Hotel Group",
+    "website": "http://www.napleshotelgroup.com/"
+  },
+  {
+    "name": "Oxford Hotels & Resorts, LLC",
+    "website": "https://ohrllc.com/"
+  },
+  {
+    "name": "Aimbridge Hospitality",
+    "website": "http://www.aimbridgehospitality.com/"
+  },
+  {
+    "name": "AON Hospitality Group",
+    "website": "https://www.aonhg.com/"
+  },
+  {
+    "name": "Opal Hotels Group",
+    "website": "https://www.opalhotelsgroup.com/"
+  },
+  {
+    "name": "Atrium Hospitality",
+    "website": "https://www.atriumhospitality.com/"
+  },
+  {
+    "name": "Driftwood Hospitality Management",
+    "website": "https://www.driftwoodhospitality.com/"
+  },
+  {
+    "name": "Far East Hospitality Management",
+    "website": "https://www.fareasthospitality.com/"
+  },
+  {
+    "name": "Giri Hotel Management",
+    "website": "https://www.girihotels.com/"
+  },
+  {
+    "name": "Great Wolf Resorts",
+    "website": "https://www.greatwolfresorts.com/"
+  },
+  {
+    "name": "Hilton Grand Vacations",
+    "website": "https://www.hiltongrandvacations.com/"
+  },
+  {
+    "name": "Iconic Hotels by Geocon",
+    "website": "https://geocon.com.au/hotels/iconic-hotels/"
+  },
+  {
+    "name": "Jamsan Management",
+    "website": "https://www.jamsan.us/"
+  },
+  {
+    "name": "Loews Hotels",
+    "website": "https://www.loewshotels.com/"
+  },
+  {
+    "name": "Marriott Vacations Worldwide",
+    "website": "https://www.marriottvacationsworldwide.com/"
+  },
+  {
+    "name": "Parks Hospitality Group",
+    "website": "https://www.parkshotels.com/"
+  },
+  {
+    "name": "SilverBirch Hotels & Resorts",
+    "website": "https://www.silverbirchhotels.com/"
+  },
+  {
+    "name": "Westmont Hospitality Group",
+    "website": "https://www.whg.com/"
+  },
+  {
+    "name": "ARK Hospitality",
+    "website": "https://arkhospitality.com/"
+  },
+  {
+    "name": "Hotel Commonwealth",
+    "website": "https://www.commonwealthhotels.com/"
+  },
+  {
+    "name": "Lodging Hospitality Management",
+    "website": "http://www.lhmc.com/"
+  },
+  {
+    "name": "Mandarin Oriental",
+    "website": "https://www.mandarinoriental.com/"
+  },
+  {
+    "name": "Quorum Hospitality",
+    "website": "https://www.quorumhotels.com/"
+  },
+  {
+    "name": "Rosen Hotels & Resorts",
+    "website": "http://www.rosenhotels.com/"
+  },
+  {
+    "name": "Schulte Hospitality Group",
+    "website": "https://schultehotels.com/"
+  },
+  {
+    "name": "Starwood Capital Group",
+    "website": "https://www.starwoodcapital.com/"
+  },
+  {
+    "name": "Starwood Hotels",
+    "website": "https://www.starwoodhotels.com/"
+  },
+  {
+    "name": "Dimension Hospitality",
+    "website": "https://dimensionhospitality.com/"
+  },
+  {
+    "name": "Extended Stay America",
+    "website": "http://www.extendedstayamerica.com/"
+  },
+  {
+    "name": "High Hotels Ltd.",
+    "website": "http://www.highhotels.com/"
+  },
+  {
+    "name": "Sonesta International Hotels",
+    "website": "https://www.sonesta.com/"
+  },
+  {
+    "name": "The Olympia Companies",
+    "website": "https://theolympiacompanies.com/"
+  },
+  {
+    "name": "Four Sisters Inns",
+    "website": "https://www.foursisters.com/"
+  },
+  {
+    "name": "Lodging Host Hotel Corporation",
+    "website": "http://www.lodginghost.com/"
+  },
+  {
+    "name": "The Walt Disney Company",
+    "website": "https://thewaltdisneycompany.com/investor-relations/"
+  },
+  {
+    "name": "Aspen Hospitality",
+    "website": "https://www.thelittlenell.com/"
+  },
+  {
+    "name": "Avocet Hospitality Group",
+    "website": "https://www.avocethospitality.com/"
+  },
+  {
+    "name": "Bartell Hotels",
+    "website": "http://www.bartellhotels.com/"
+  },
+  {
+    "name": "Firmdale Hotels PLC",
+    "website": "https://www.firmdalehotels.com/"
+  },
+  {
+    "name": "IMIC Hotels",
+    "website": "https://www.imichotels.com/"
+  },
+  {
+    "name": "Remington Hotels",
+    "website": "http://www.remingtonhotels.com/"
+  },
+  {
+    "name": "Dorchester Collection",
+    "website": "https://www.dorchestercollection.com/"
+  },
+  {
+    "name": "Landry's",
+    "website": "https://www.landrysinc.com/"
+  },
+  {
+    "name": "Springboard Hospitality",
+    "website": "https://www.springboardhospitality.com/"
+  },
+  {
+    "name": "d3h Hotels Inc.",
+    "website": "https://www.d3h.ca/"
+  },
+  {
+    "name": "LGH Hotels Management Ltd",
+    "website": "https://www.lghhm.com/"
+  },
+  {
+    "name": "Lodging Dynamics Hospitality Group",
+    "website": "http://www.lodgingdynamics.com/"
+  },
+  {
+    "name": "Sterling Holiday Resorts Limited",
+    "website": "https://www.sterlingholidays.com/"
+  },
+  {
+    "name": "Westgate Resorts",
+    "website": "http://www.westgateresorts.com/about/"
+  },
+  {
+    "name": "Accor",
+    "website": "https://group.accor.com/"
+  },
+  {
+    "name": "Hard Rock",
+    "website": "https://www.hardrock.com/"
+  },
+  {
+    "name": "Hyatt Corporation",
+    "website": "https://www.hyatt.com/"
+  },
+  {
+    "name": "IDM Hospitality Management",
+    "website": "https://idmhospitality.com/"
+  },
+  {
+    "name": "Kasa",
+    "website": "https://kasa.com/"
+  },
+  {
+    "name": "Kirkwood Collection",
+    "website": "https://www.kirkwoodcollection.com/"
+  },
+  {
+    "name": "Marriott International",
+    "website": null
+  },
+  {
+    "name": "Scarlett Hotel Group",
+    "website": "http://scarletthotelgroup.com/"
+  },
+  {
+    "name": "Aileron Management",
+    "website": "https://aileronmanagement.com/"
+  },
+  {
+    "name": "Grand America Hotels & Resorts",
+    "website": "https://www.grandamericahotelsandresorts.com/"
+  },
+  {
+    "name": "IHG Hotels & Resorts",
+    "website": null
+  },
+  {
+    "name": "Paradigm Hotels Group",
+    "website": "http://www.paradigmhotelsgroup.com/"
+  },
+  {
+    "name": "Sandos Hotels & Resorts",
+    "website": "https://www.sandos.com/"
+  },
+  {
+    "name": "Exclusive Collection",
+    "website": "http://www.exclusive.co.uk/"
+  },
+  {
+    "name": "GREENS CO., LTD.",
+    "website": "https://www.kk-greens.jp/"
+  },
+  {
+    "name": "HDG Hotels (Hotel Development and Management Group",
+    "website": "https://hdghotels.com/"
+  },
+  {
+    "name": "Kew Green Hotels",
+    "website": "https://www.kewgreenhotels.com/"
+  },
+  {
+    "name": "DAN HOTELS",
+    "website": "https://www.danhotels.com/"
+  },
+  {
+    "name": "H.I. Development",
+    "website": "http://www.hidevelopment.com/"
+  },
+  {
+    "name": "LodgeWorks",
+    "website": "https://www.lodgeworks.com/"
+  },
+  {
+    "name": "New Castle Hotels & Resorts",
+    "website": "http://www.newcastlehotels.com/"
+  },
+  {
+    "name": "Placemakr",
+    "website": "https://www.placemakr.com/about/what-is-placemakr"
+  },
+  {
+    "name": "Hilton Worldwide",
+    "website": "https://www.hilton.com/en/"
+  },
+  {
+    "name": "Brend Hotels",
+    "website": "https://brend-hotels.co.uk/"
+  },
+  {
+    "name": "Maybourne Hotel Group",
+    "website": "https://www.maybourne.com/"
+  },
+  {
+    "name": "Shreem Capital",
+    "website": "http://shreemcapital.us/"
+  },
+  {
+    "name": "Whitbread",
+    "website": "http://www.whitbread.co.uk/"
+  },
+  {
+    "name": "Dakota Hotels",
+    "website": "https://www.dakotahotels.co.uk/"
+  },
+  {
+    "name": "Harrison Group",
+    "website": "https://harrisongrouphotels.com/"
+  },
+  {
+    "name": "SB Hotels",
+    "website": "https://www.sbhotels.es/en/"
+  },
+  {
+    "name": "Synergy Global Housing",
+    "website": "https://www.synergyhousing.com/"
+  },
+  {
+    "name": "Paramount Hotels",
+    "website": "http://www.paramounthotels.com/"
+  },
+  {
+    "name": "Evans Hotels",
+    "website": "https://www.evanshotels.com/"
+  },
+  {
+    "name": "Prince Resort Hawaii",
+    "website": "http://princeresortshawaii.com/"
+  },
+  {
+    "name": "Gold Key | PHR",
+    "website": "https://www.goldkeyphr.com/"
+  },
+  {
+    "name": "Hershey Entertainment & Resorts Company",
+    "website": "https://www.hersheyentertainmentandresorts.com/"
+  },
+  {
+    "name": "Rebel Hospitality",
+    "website": "https://www.rebelhospitalityllc.com/"
+  },
+  {
+    "name": "Grace Bay Resorts, Turks & Caicos",
+    "website": "https://gracebayresorts.com/"
+  },
+  {
+    "name": "Purpose Lodging",
+    "website": "https://purposelodging.com/"
+  },
+  {
+    "name": "Catalina Island Company",
+    "website": "https://www.scico.com/"
+  },
+  {
+    "name": "Carter Hospitality Group",
+    "website": "http://carterhotels.com/"
+  },
+  {
+    "name": "Myer Hospitality",
+    "website": "https://www.myerhospitality.com/"
+  },
+  {
+    "name": "KemperSports",
+    "website": "https://www.kempersports.com/"
+  },
+  {
+    "name": "SANDESTIN INVESTMENTS, L.L.C.",
+    "website": null
+  },
+  {
+    "name": "Freed Hotels & Resorts",
+    "website": "https://freedhotelsandresorts.com/"
+  },
+  {
+    "name": "Pebble Beach Resorts",
+    "website": null
+  },
+  {
+    "name": "Rem Hospitality",
+    "website": "http://www.remhospitality.com/"
+  },
+  {
+    "name": "Mohegan",
+    "website": "http://mohegangaming.com/"
+  },
+  {
+    "name": "Aadarsh Hospitality Group",
+    "website": null
+  },
+  {
+    "name": "Hotel Pommier",
+    "website": "https://hotelpommier.com/"
+  },
+  {
+    "name": "Bay Gardens Resorts",
+    "website": "https://www.baygardensresorts.com/beach-resort"
+  },
+  {
+    "name": "Drury Hotels",
+    "website": "https://www.druryhotels.com/locations/chattanooga-tn/drury-plaza-hotel-chattanooga-hamilton-place"
+  },
+  {
+    "name": "Grande Colonial Hotel / Franklin Croft Hospitality",
+    "website": "https://www.franklincroft.com/about-us/"
+  },
+  {
+    "name": "SH Hotels & Resorts",
+    "website": null
+  },
+  {
+    "name": "Love's Hotels",
+    "website": "https://www.lovehotelsinc.com/"
+  },
+  {
+    "name": "Snowbird",
+    "website": "https://www.snowbird.com/"
+  },
+  {
+    "name": "Edwardian Hotels London",
+    "website": "https://www.edwardian.com/"
+  },
+  {
+    "name": "Herschend Family Entertainment",
+    "website": "http://www.hfecorp.com/"
+  },
+  {
+    "name": "POWDR Corp",
+    "website": "http://powdr.com/"
+  }
+]
